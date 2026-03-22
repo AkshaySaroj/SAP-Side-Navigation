@@ -7,7 +7,7 @@ sap.ui.define([
         onInit() {
         },
         onCollapseExpandPress() {
-			const oSideNavigation = this.byId("_IDGenSideNavigation"),
+			const oSideNavigation = this.byId("sideNavigation"),
 				bExpanded = oSideNavigation.getExpanded();
 
 			oSideNavigation.setExpanded(!bExpanded);
